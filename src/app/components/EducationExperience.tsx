@@ -37,13 +37,13 @@ const experiences = [
   },
   {
     date: "Sep 2022 – Dec 2022",
-    title: "Frontend Developer — SinanSoft",
+    title: "Software Developer — SinanSoft",
     desc: "Built Next.js & TypeScript features, refined user flows with designers, resolved API data inconsistencies.",
     color: SLATE,
   },
   {
     date: "May 2020 – Aug 2022",
-    title: "Frontend Developer — Samatoos",
+    title: "Software Developer — Samatoos",
     desc: "Built real-time crypto dashboard features with React, created interactive visualization components with Material UI.",
     color: MINT,
   },
