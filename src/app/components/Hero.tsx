@@ -126,11 +126,13 @@ export default function Hero() {
               maxWidth: 420,
             }}
           >
-            Software Developer building reliable web applications, with a focus
-            on dashboards and data-heavy systems. I work on making complex data
-            easier to understand, improving performance, and keeping the
-            frontend maintainable. Based in Germany and open to working student
-            and full-time roles.
+            Hoda Kakhki is an AI Engineer based in Bavaria with more than six years
+            of building production web applications and four years of application
+            support. She builds AI orchestration and agentic workflows on LLM APIs,
+            evaluates the output of each step, and integrates them into full-stack
+            TypeScript applications. She holds an M.Sc. in Artificial Intelligence
+            and is currently completing an M.Sc. in Computer Science at the
+            University of Passau.
           </p>
 
           {/* CTA button — matches screenshot: wide, big, glowing green */}
