@@ -126,7 +126,7 @@ export default function Hero() {
               maxWidth: 420,
             }}
           >
-            Frontend Developer building reliable web applications, with a focus
+            Software Developer building reliable web applications, with a focus
             on dashboards and data-heavy systems. I work on making complex data
             easier to understand, improving performance, and keeping the
             frontend maintainable. Based in Germany and open to working student
