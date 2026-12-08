@@ -31,7 +31,7 @@ const MINT = {
 const experiences = [
   {
     date: "Jan 2023 – Jan 2025",
-    title: "Frontend Developer — BehineSazanToos (BSTC)",
+    title: "Senior Software Developer — BehineSazanToos (BSTC)",
     desc: "Modularized Vue 3 components, improved large-scale analytics dashboard performance, streamlined frontend data handling.",
     color: ORANGE,
   },
