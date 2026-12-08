@@ -31,16 +31,16 @@ const categories = [
       </svg>
     ),
     skills: [
-      { name: "JavaScript", pct: 92 },
-      { name: "TypeScript", pct: 88 },
-      { name: "HTML / CSS / SASS", pct: 95 },
-      { name: "MySQL / Node.js", pct: 75 },
+      { name: "TypeScript", pct: 91 },
+      { name: "JavaScript", pct: 87 },
+      { name: "Python", pct: 79 },
+      { name: "SQL", pct: 84 },
     ],
   },
   {
     id: "frameworks",
     title: "Frameworks & UI",
-    subtitle: "Frontend ecosystem",
+    subtitle: "Frameworks & backend",
     iconBg: "#ede9fe",
     iconColor: "#7c3aed",
     barColor: "#7c3aed",
@@ -62,16 +62,16 @@ const categories = [
       </svg>
     ),
     skills: [
-      { name: "React / Next.js", pct: 93 },
-      { name: "Vue 3 / Quasar", pct: 85 },
-      { name: "Tailwind / Bootstrap", pct: 90 },
-      { name: "Material UI", pct: 82 },
+      { name: "React / Next.js", pct: 94 },
+      { name: "Vue", pct: 86 },
+      { name: "Node.js", pct: 77 },
+      { name: "MongoDB / NoSQL", pct: 72 },
     ],
   },
   {
     id: "tools",
-    title: "Tools & Methods",
-    subtitle: "Workflow & collaboration",
+    title: "AI & Agents",
+    subtitle: "AI orchestration",
     iconBg: "#dbeafe",
     iconColor: "#3b82f6",
     barColor: "#3b82f6",
@@ -90,10 +90,10 @@ const categories = [
       </svg>
     ),
     skills: [
-      { name: "Git / Figma / Shopify", pct: 90 },
-      { name: "REST API / AJAX", pct: 88 },
-      { name: "Responsive Design / UI-UX", pct: 92 },
-      { name: "Scrum", pct: 80 },
+      { name: "LLM APIs (Claude)", pct: 89 },
+      { name: "Agentic workflows / RAG", pct: 83 },
+      { name: "AI evaluation", pct: 78 },
+      { name: "AWS / CI-CD", pct: 81 },
     ],
   },
 ];
