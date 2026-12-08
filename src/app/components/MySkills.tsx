@@ -421,7 +421,7 @@ export default function MySkills() {
                 fontFamily: "'JetBrains Mono',monospace",
               }}
             >
-              Frontend Developer
+              Software Developer
             </p>
           </div>
         </div>

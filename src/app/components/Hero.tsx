@@ -112,7 +112,7 @@ export default function Hero() {
               fontWeight: 600,
             }}
           >
-            Frontend Developer
+            Software Developer
           </p>
 
           <p
