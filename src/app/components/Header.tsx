@@ -5,6 +5,7 @@ import { gsap } from "gsap";
 
 const NAV = [
   { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
   { label: "Case Studies", href: "#case-studies" },
   { label: "My Skills", href: "#my-skills" },
   { label: "Experience", href: "#experience" },
