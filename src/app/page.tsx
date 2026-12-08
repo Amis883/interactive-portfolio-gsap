@@ -1,4 +1,3 @@
-import About from "./components/About";
 import CaseStudies from "./components/CaseStudies";
 import EducationExperience from "./components/EducationExperience";
 import GetInTouch from "./components/GetInTouch";
@@ -11,7 +10,6 @@ export default function HomePage() {
     <main className="min-h-screen bg-[#0a0a0a]">
       <Header />
       <Hero />
-      <About />
       <CaseStudies />
       <MySkills />
       <EducationExperience />
