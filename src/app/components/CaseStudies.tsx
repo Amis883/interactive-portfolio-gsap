@@ -74,6 +74,22 @@ const caseStudies = [
     link: "#",
     layout: "image-right" as const,
   },
+  {
+    id: 5,
+    tag: "AI / Full-stack",
+    tagStyle: { background: "#e6efeb", color: "#3f6b5a" },
+    btnStyle: { background: "#5f8a78" },
+    btnHover: "#4d7564",
+    title: "Apla — Personalised Job Applications",
+    description:
+      "Built a full-stack AI app that turns uploaded career documents and a job ad into a tailored resume and cover letter, exported as DOCX, PDF and LaTeX. Designed a calm four-step flow in Next.js and Tailwind CSS, backed by FastAPI, SQLAlchemy and PostgreSQL in an EU region. The public version runs a demo mode with sample data, so visitors can try the full flow without signing up.",
+    image: "/apla.png",
+    imageAlt: "Apla landing page with the headline Apply as who you actually are",
+    accentColor: "#6b8f7e",
+    shadowColor: "rgba(107,143,126,0.25)",
+    link: "https://apla-lac.vercel.app",
+    layout: "image-left" as const,
+  },
 ];
 
 /* ── Browser mockup frame around screenshot ── */
