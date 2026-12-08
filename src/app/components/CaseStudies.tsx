@@ -90,6 +90,22 @@ const caseStudies = [
     link: "https://apla-lac.vercel.app",
     layout: "image-left" as const,
   },
+  {
+    id: 6,
+    tag: "PWA / Language Learning",
+    tagStyle: { background: "#ffe4e6", color: "#9f1239" },
+    btnStyle: { background: "#e11d48" },
+    btnHover: "#be123c",
+    title: "Hopopo — Daily Shadowing Practice",
+    description:
+      "Built an installable, offline-first language practice app that turns a learner's own textbook into short daily shadowing sessions in 21 languages. OCR and text extraction run on the device, and a speech check colours each word as it is spoken. Written in plain HTML, CSS and native ES modules with no build step, and covered by 29 unit tests. No account and no server, so the data stays on the user's device.",
+    image: "/hopopo.png",
+    imageAlt: "Hopopo practice setup screen for choosing a language, level and daily minutes",
+    accentColor: "#e11d48",
+    shadowColor: "rgba(225,29,72,0.25)",
+    link: "https://amis883.github.io/Hopopo/",
+    layout: "image-right" as const,
+  },
 ];
 
 /* ── Browser mockup frame around screenshot ── */
